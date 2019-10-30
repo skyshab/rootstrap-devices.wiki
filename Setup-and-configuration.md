@@ -110,5 +110,6 @@ The RootstrapDevices class accepts a multidimensional array that defines the dev
 
 **preview_height**: The max height of the Customize Preview area when the device is selected.
 
+### Device Collection
 
 The configured Collection of devices can be accessed with the Rootstrap\Devices\Manager::collection() method. This can be then used in the creation of a Rootstrap\Screens Collection.
