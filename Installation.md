@@ -9,9 +9,10 @@ Use the following command from your command line to install the package.
 ```
 composer require skyshab/rootstrap-devices
 ```
+
 ## Dependencies
 
-Rootstrap Devices has the following dependencies, which will be installed automatically when installing the module. 
+Rootstrap Devices has the following dependencies, which will be added automatically when installing the module. 
 
 * Hybrid Core 5.1+ 
 * Rootstrap 2.0+
