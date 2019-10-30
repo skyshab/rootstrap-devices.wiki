@@ -113,3 +113,6 @@ The RootstrapDevices class accepts a multidimensional array that defines the dev
 ### Device Collection
 
 The configured Collection of devices can be accessed with the Rootstrap\Devices\Manager::collection() method. This can be then used in the creation of a Rootstrap\Screens Collection.
+
+Within a Provider, the Collection can be accessed like this:
+`$this->app->resolve('rootstrap/devices')->collection()`
