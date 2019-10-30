@@ -104,7 +104,7 @@ The RootstrapDevices class accepts a multidimensional array that defines the dev
 
 **max**: The maximum screen width for the device. This would generally only be empty for a "desktop" device. 
 
-**icon**: The icon to use in the Customizer interface. The icons use the "Dashicons" font by default, and this value will be added as the CSS "content" attribute for the device element in the interface. 
+**icon**: The icon to use in the Customizer interface. The icons use the "Dashicons" font by default, and this value will be added as the CSS "content" attribute for the device button element. 
 
 **preview_width**: The max width of the Customize Preview area when the device is selected.
 
