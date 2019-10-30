@@ -6,8 +6,7 @@ Example Provider:
 <?php
 use Hybrid\Tools\ServiceProvider;
 use Rootstrap\Rootstrap;
-use Rootstrap\Devices\Devices as RootstrapDevices;
-use Rootstrap\Devices\Manager as RootstrapDevicesManager;
+use Rootstrap\Devices\Manager as RootstrapDevices;
 
 /**
  * Rootstrap service provider.
@@ -29,16 +28,15 @@ class RootstrapProvider extends ServiceProvider {
         /**
          * Rootstrap Core
          */
-        $this->app->singleton( 'rootstrap', Rootstrap::class );
+        $this->app->singleton( 'rootstrap', 
+            new Rootstrap()
+        );
 
         /**
          * Devices Manager
          */
         $this->app->singleton( 'rootstrap/devices',
-            new RootstrapDevicesManager(
-                // devices instance
-                new RootstrapDevices()
-            )
+            new RootstrapDevices()
         );        
     }
 
@@ -67,32 +65,29 @@ Rootstrap Devices can have configuration data passed in upon instantiation. If n
  * Devices Manager with explicit devices defined
  */
 $this->app->singleton( 'rootstrap/devices',
-    new RootstrapDevicesManager(
-        // devices instance
-        new RootstrapDevices([
-            'mobile' => [
-                'min' => '',
-                'max' => '767px',
-                'icon' => '"\\f470"',
-                'preview_width' => '375px',
-                'preview_height' => '677px'
-            ],
-            'tablet' => [
-                'min' => '768px',
-                'max' => '1024px',
-                'icon' => '"\\f471"',
-                'preview_width' => '768px',
-                'preview_height' => '100%'
-            ],
-            'desktop' => [
-                'min' => '1025px',
-                'max' => '',
-                'icon' => '"\\f472"',
-                'preview_width' => '100%',
-                'preview_height' => '100%'
-            ]
-        ])
-    )
+    new RootstrapDevices([
+        'mobile' => [
+            'min' => '',
+            'max' => '767px',
+            'icon' => '"\\f470"',
+            'preview_width' => '375px',
+            'preview_height' => '677px'
+        ],
+        'tablet' => [
+            'min' => '768px',
+            'max' => '1024px',
+            'icon' => '"\\f471"',
+            'preview_width' => '768px',
+            'preview_height' => '100%'
+        ],
+        'desktop' => [
+            'min' => '1025px',
+            'max' => '',
+            'icon' => '"\\f472"',
+            'preview_width' => '100%',
+            'preview_height' => '100%'
+        ]
+    ])
 ); 
 ```
 
