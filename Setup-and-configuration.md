@@ -96,7 +96,9 @@ $this->app->singleton( 'rootstrap/devices',
 ); 
 ```
 
-The RootstrapDevices class accepts a multidimensional array that defines the devices to use in the Customizer interface. 
+### Device Attributes
+
+The RootstrapDevices class accepts a multidimensional array that defines the devices to use in the Customizer interface. Each device has the following attributes:
 
 **min**: The minimum screen width for the device. This would be empty only for a "mobile" device. 
 
