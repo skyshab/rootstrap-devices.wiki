@@ -1,1 +1,1 @@
-hey
+Rootstrap is a collection of modules for use in a project using the Hybrid Core library. Rootstrap Devices is a module for managing the devices used in the customizer and customize preview.
